@@ -3,6 +3,22 @@
    MODAL DE REDIRECIONAMENTO
 ========================= */
 
+// Guarda o estado original do botão Jogos.
+let estadoAnteriorJogos = false;
+
+// Localiza o botão principal do submenu Jogos.
+function obterBotaoJogos() {
+
+    const linkAventura = document.querySelector(
+        '#header-container .link-jogo-externo'
+    );
+
+    return linkAventura
+        ?.closest('.menu-item')
+        ?.querySelector('.menu-link');
+}
+
+
 // Aguarda o carregamento do componente HTML.
 document.addEventListener('click', function (evento) {
 
@@ -19,6 +35,14 @@ document.addEventListener('click', function (evento) {
         if (modal) {
             modal.classList.add('ativo');
             modal.setAttribute('aria-hidden', 'false');
+        }
+
+        // Destaca Jogos enquanto o popup estiver aberto.
+        const botaoJogos = obterBotaoJogos();
+
+        if (botaoJogos) {
+            estadoAnteriorJogos = botaoJogos.classList.contains('ativo');
+            botaoJogos.classList.add('ativo');
         }
 
         return;
@@ -42,6 +66,7 @@ document.addEventListener('click', function (evento) {
     }
 });
 
+
 // Função responsável por fechar o popup.
 function fecharModal(modal) {
 
@@ -49,7 +74,15 @@ function fecharModal(modal) {
 
     modal.classList.remove('ativo');
     modal.setAttribute('aria-hidden', 'true');
+
+    // Restaura o destaque original de Jogos.
+    const botaoJogos = obterBotaoJogos();
+
+    if (botaoJogos) {
+        botaoJogos.classList.toggle('ativo', estadoAnteriorJogos);
+    }
 }
+
 
 // Fecha o popup ao pressionar ESC.
 document.addEventListener('keydown', function (evento) {
@@ -61,4 +94,3 @@ document.addEventListener('keydown', function (evento) {
         fecharModal(modal);
     }
 });
-    
