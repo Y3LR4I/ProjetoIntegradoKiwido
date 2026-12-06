@@ -38,7 +38,7 @@
     background: #F1FFE9;
     border-radius: 20px;
 
-    text-align: center;
+    text-align: left;
 
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
 
@@ -55,8 +55,8 @@
 .modal-redirecionamento-icone {
     display: block;
 
-    width: 75px;
-    height: 75px;
+    width: 110px;
+    height: 110px;
 
     object-fit: contain;
 
@@ -72,6 +72,7 @@
 
     font-size: 25px;
     font-weight: 700;
+    text-align: center;
 }
 
 /* Textos */
@@ -95,6 +96,7 @@
     font-weight: 700;
 }
 
+
 /* Botões */
 
 .modal-redirecionamento-acoes {
@@ -105,44 +107,46 @@
 
 .modal-redirecionamento-acoes button {
     min-width: 125px;
-
     padding: 12px 22px;
 
-    border: 2px solid var(--cor-principal);
+    border: 2px solid;
     border-radius: 8px;
+
+    background: #F1FFE9;
 
     font-size: 15px;
     font-weight: 700;
 
     cursor: pointer;
-
     transition: 0.2s ease;
 }
 
 /* Continuar */
 
 #continuar-redirecionamento {
-    color: #F1FFE9;
-    background: var(--cor-principal);
+    color: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+    background: #F1FFE9;
 }
 
 #continuar-redirecionamento:hover {
-    background: #24551D;
-    border-color: #24551D;
+    color: #F1FFE9;
+    background: var(--cor-secundaria);
 }
 
 /* Cancelar */
 
 #cancelar-redirecionamento {
     color: var(--cor-principal);
-    background: transparent;
+    border-color: var(--cor-principal);
+    background: #F1FFE9;
 }
 
 #cancelar-redirecionamento:hover {
     color: #F1FFE9;
-    background: var(--cor-secundaria);
-    border-color: var(--cor-secundaria);
+    background: var(--cor-principal);
 }
+
 
 /* Responsividade */
 
