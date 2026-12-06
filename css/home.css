@@ -1182,7 +1182,6 @@
 .contato-subtitulo {
     width: 320px;
     padding: 12px 24px;
-    border-radius: 25px;
     text-align: center;
     color: var(--cor-fundo);
     font-size: 24px;
@@ -1192,10 +1191,6 @@
 
 .contato-subtitulo-verde {
     background-color: var(--cor-texto-card);
-}
-
-.contato-subtitulo-laranja {
-    background-color: var(--cor-secundaria);
 }
 
 /* ENDEREÇO */
@@ -1493,8 +1488,14 @@
     display: block;
     width: 100%;
     height: 230px;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 25px;
+
+    border: 2px solid var(--cor-borda-filtro-noticia);
+}
+
+.jogo-imagem-tabuleiro {
+    object-fit: cover;
 }
 
 /* Categorias */

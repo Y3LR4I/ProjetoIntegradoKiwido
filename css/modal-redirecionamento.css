@@ -1,0 +1,165 @@
+
+/* =========================
+   MODAL DE REDIRECIONAMENTO
+========================= */
+
+.modal-redirecionamento {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Modal aberto */
+.modal-redirecionamento.ativo {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Conteúdo principal */
+.modal-redirecionamento-conteudo {
+    position: relative;
+
+    width: 100%;
+    max-width: 460px;
+
+    padding: 40px 32px;
+
+    background: #F1FFE9;
+    color: #163812;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+
+    transform: translateY(15px);
+    transition: transform 0.3s ease;
+}
+
+.modal-redirecionamento.ativo .modal-redirecionamento-conteudo {
+    transform: translateY(0);
+}
+
+/* Ícone */
+.modal-redirecionamento-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 22px;
+
+    background: #163812;
+    color: #F1FFE9;
+
+    border-radius: 50%;
+
+    font-size: 32px;
+}
+
+/* Título */
+.modal-redirecionamento-conteudo h2 {
+    margin-bottom: 15px;
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Descrição */
+.modal-redirecionamento-conteudo p {
+    margin-bottom: 28px;
+
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Botões */
+.modal-redirecionamento-acoes {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+/* Estilo geral dos botões */
+.modal-redirecionamento-acoes button {
+    min-width: 125px;
+
+    padding: 12px 22px;
+
+    border: 2px solid #163812;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+/* Cancelar */
+#cancelar-redirecionamento {
+    background: transparent;
+    color: #163812;
+}
+
+#cancelar-redirecionamento:hover {
+    background: #163812;
+    color: #F1FFE9;
+}
+
+/* Continuar */
+#continuar-redirecionamento {
+    background: #163812;
+    color: #F1FFE9;
+}
+
+#continuar-redirecionamento:hover {
+    background: #285C20;
+    border-color: #285C20;
+}
+
+/* Efeito ao passar o mouse */
+.modal-redirecionamento-acoes button:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+
+    .modal-redirecionamento-conteudo {
+        padding: 32px 22px;
+    }
+
+    .modal-redirecionamento-conteudo h2 {
+        font-size: 21px;
+    }
+
+    .modal-redirecionamento-conteudo p {
+        font-size: 14px;
+    }
+
+    .modal-redirecionamento-acoes {
+        flex-direction: column-reverse;
+    }
+
+    .modal-redirecionamento-acoes button {
+        width: 100%;
+    }
+}
