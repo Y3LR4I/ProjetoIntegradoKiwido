@@ -1,106 +1,76 @@
 /* =========================
-   ESTRUTURA DO HERO
+   BANNER DE NOTÍCIAS
 ========================= */
 
-/* Define a área principal do banner e controla o conteúdo que ultrapassa seus limites */
-.hero-section {
-    margin-top: 0;
-    padding-top: 0;
+.banner-noticias {
     position: relative;
-    overflow: hidden;
+    width: 100%;
+    min-height: 600px;
+    background-color: var(--cor-principal);
 }
 
-/* Divisor decorativo em formato de onda na parte inferior do banner */
-.divisor-onda {
+/* Container principal */
+.banner-noticias-container {
+    position: relative;
+    width: 100%;
+    max-width: var(--largura-conteudo);
+    margin: 0 auto;
+    padding: 80px var(--margem-lateral) 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    min-height: 650px;
+}
+
+/* Conteúdo textual */
+.banner-noticias-conteudo {
+    max-width: 650px;
+    color: var(--cor-fundo);
+}
+
+.banner-noticias-conteudo h1 {
+    font-family: 'Righteous', sans-serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.banner-noticias-conteudo p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Imagem decorativa */
+.banner-noticias-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-noticias-imagem img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Onda inferior */
+.noticias-divisor-onda {
     position: absolute;
     bottom: -1px;
     left: 0;
     width: 100%;
-    line-height: 0;
-    z-index: 2;
+    height: 120px;
     pointer-events: none;
 }
 
-/* Faz o SVG da onda ocupar toda a largura disponível */
-.divisor-onda svg {
+.noticias-divisor-onda svg {
     display: block;
     width: 100%;
-    height: 90px;
-}
-
-/* =========================
-   BANNER DE NOTÍCIAS
-========================= */
-
-/* Estrutura principal do banner com imagem de fundo e conteúdo centralizado */
-.banner-noticias {
-    position: relative;
-    width: 100%;
-    height: 600px;
-    overflow: hidden;
-
-    display: flex;
-    align-items: center;
-}
-
-/* Imagem utilizada como fundo do banner */
-.banner-noticias-imagem {
-    position: absolute;
-    inset: 0;
-
-    width: 100%;
-    height: 600px;
-
-    object-fit: cover;
-    object-position: center;
-
-    z-index: 0;
-}
-
-/* Cria uma camada escura sobre a imagem para melhorar a leitura do texto */
-.banner-noticias::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background: linear-gradient(to right,
-            rgba(0, 0, 0, 0.7),
-            rgba(0, 0, 0, 0.1));
-
-    z-index: 1;
-}
-
-/* Container que organiza o título e o texto do banner */
-.banner-noticias-conteudo {
-    position: relative;
-    z-index: 2;
-
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 30px;
-
-    color: var(--cor-texto-hero);
-    box-sizing: border-box;
-}
-
-/* Estilização do título principal do banner */
-.banner-noticias-conteudo h1 {
-    max-width: 400px;
-    margin: 0 0 16px;
-    font-family: "Righteous";
-
-    font-size: 48px;
-    font-weight: bold;
-}
-
-/* Estilização do texto abaixo do título */
-.banner-noticias-conteudo p {
-    max-width: 400px;
-    margin: 0;
-
-    font-size: 18px;
-    line-height: 1.6;
+    height: 100%;
 }
 
 /* =========================

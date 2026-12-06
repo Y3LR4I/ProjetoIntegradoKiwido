@@ -209,3 +209,57 @@ carregarComponente(
     '#footer-container',
     new URL('footer.html', urlComponents).href
 );
+
+
+/* =========================
+   CARREGAMENTO DO CSS DO MODAL
+========================= */
+
+// Cria a referência para o arquivo CSS.
+const estiloModal = document.createElement('link');
+
+estiloModal.rel = 'stylesheet';
+
+estiloModal.href = new URL(
+    '../css/modal-redirecionamento.css',
+    document.currentScript.src
+).href;
+
+// Adiciona o CSS ao head da página.
+document.head.appendChild(estiloModal);
+
+
+/* =========================
+   CARREGAMENTO DO MODAL DE REDIRECIONAMENTO
+========================= */
+
+// Cria automaticamente o container do modal.
+const containerModal = document.createElement('div');
+
+containerModal.id = 'modal-redirecionamento-container';
+
+// Insere o container no final do body.
+document.body.appendChild(containerModal);
+
+// Carrega o componente HTML do modal.
+carregarComponente(
+    '#modal-redirecionamento-container',
+    new URL('../components/modal-redirecionamento.html', document.currentScript.src).href
+);
+
+
+/* =========================
+   CARREGAMENTO DO JS DO MODAL
+========================= */
+
+// Carrega o JavaScript responsável pelo funcionamento do popup.
+const scriptModal = document.createElement('script');
+
+scriptModal.src = new URL(
+    '../js/modal-redirecionamento.js',
+    document.currentScript.src
+).href;
+
+scriptModal.defer = true;
+
+document.body.appendChild(scriptModal);

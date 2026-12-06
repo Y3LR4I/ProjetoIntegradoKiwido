@@ -1,0 +1,64 @@
+
+/* =========================
+   MODAL DE REDIRECIONAMENTO
+========================= */
+
+// Aguarda o carregamento do componente HTML.
+document.addEventListener('click', function (evento) {
+
+    const modal = document.querySelector('#modal-redirecionamento');
+
+    // Verifica se o clique veio de um elemento que abre o modal.
+    const linkExterno = evento.target.closest('.link-jogo-externo');
+
+    if (linkExterno) {
+
+        evento.preventDefault();
+
+        // Abre o popup.
+        if (modal) {
+            modal.classList.add('ativo');
+            modal.setAttribute('aria-hidden', 'false');
+        }
+
+        return;
+    }
+
+    // Fecha o popup ao clicar em Cancelar.
+    if (evento.target.closest('#cancelar-redirecionamento')) {
+        fecharModal(modal);
+        return;
+    }
+
+    // Fecha o popup ao clicar fora do conteúdo.
+    if (evento.target === modal) {
+        fecharModal(modal);
+        return;
+    }
+
+    // Redireciona ao clicar em Continuar.
+    if (evento.target.closest('#continuar-redirecionamento')) {
+        window.location.href = 'https://marvinicius.itch.io/pegada-ecolgica';
+    }
+});
+
+// Função responsável por fechar o popup.
+function fecharModal(modal) {
+
+    if (!modal) return;
+
+    modal.classList.remove('ativo');
+    modal.setAttribute('aria-hidden', 'true');
+}
+
+// Fecha o popup ao pressionar ESC.
+document.addEventListener('keydown', function (evento) {
+
+    if (evento.key === 'Escape') {
+
+        const modal = document.querySelector('#modal-redirecionamento');
+
+        fecharModal(modal);
+    }
+});
+    

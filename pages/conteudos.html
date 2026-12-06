@@ -18,32 +18,54 @@
     <div id="header-container"></div>
 
 
+
     <!-- Banner de Notícias -->
     <section class="banner-noticias">
 
-        <img src="../assets/images/hero/img_heroSection2_01.png" alt="Imagem de destaque do Projeto Mangue Vivo"
-            class="banner-noticias-imagem">
+        <div class="banner-noticias-container">
 
-        <div class="banner-noticias-conteudo">
-            <h1>Notícias do Mangue Vivo</h1>
+            <div class="banner-noticias-conteudo">
 
-            <p>
-                Acompanhe as notícias, ações e novidades do Mangue Vivo, além de novidades sobre as
-                nossas atividades e muito mais.
-            </p>
+                <h1>Notícias do Mangue Vivo</h1>
+
+                <p>
+                    Acompanhe as notícias, ações e novidades do Mangue Vivo,
+                    além das nossas atividades e.
+                </p>
+
+            </div>
+
+            <div class="banner-noticias-imagem" aria-hidden="true">
+                <img src="../assets/icones/icone_home_noticias.png" alt="">
+            </div>
+
         </div>
 
-        <div class="divisor-onda" aria-hidden="true">
+        <!-- Onda de transição do banner -->
+        <div class="noticias-divisor-onda" aria-hidden="true">
+
             <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0,45
-                    C180,140 280,-30 460,50
-                    C650,150 760,-35 920,55
-                    C1100,145 1280,-25 1440,45
-                    L1440,120 L0,120 Z" fill="var(--cor-fundo)" />
+
+                <path d="
+                    M0,75
+                    C80,40 150,25 240,25
+                    C330,25 360,75 480,75
+                    C600,75 630,25 720,25
+                    C810,25 840,75 960,75
+                    C1080,75 1110,25 1200,25
+                    C1290,25 1360,40 1440,75
+                    L1440,120
+                    L0,120
+                    Z
+                " fill="var(--cor-fundo)" />
+
             </svg>
+
         </div>
+
 
     </section>
+
 
     <!-- FILTROS E BUSCA -->
     <section class="container noticias-filtros">
