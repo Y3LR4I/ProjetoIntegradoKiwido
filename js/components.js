@@ -126,6 +126,14 @@ function marcarPaginaAtual(container, contatoVisivel = null) {
 
         // Obtém o endereço completo do link.
         const urlLink = new URL(link.getAttribute('href'), document.baseURI);
+
+        // Ignora links que apenas abrem modais.
+        if (link.classList.contains('link-jogo-externo')) {
+            link.classList.remove('ativo');
+            link.removeAttribute('aria-current');
+            return;
+        }
+
         const caminhoLink = urlLink.pathname;
 
         // Verifica se o link corresponde à página inicial.
@@ -172,7 +180,14 @@ function marcarPaginaAtual(container, contatoVisivel = null) {
 
         // Verifica se algum link do submenu corresponde à página atual.
         const submenuAtivo = Array.from(linksSubmenu).some(link => {
+
+            // Links que abrem modais não representam páginas.
+            if (link.classList.contains('link-jogo-externo')) {
+                return false;
+            }
+
             const urlLink = new URL(link.getAttribute('href'), document.baseURI);
+
             return urlLink.pathname === paginaParaComparacao;
         });
 
