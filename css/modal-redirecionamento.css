@@ -9,12 +9,12 @@
     z-index: 9999;
 
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
 
     padding: 20px;
 
-    background: rgba(0, 0, 0, 0.65);
+    background: rgba(0, 0, 0, 0.55);
 
     opacity: 0;
     visibility: hidden;
@@ -22,29 +22,25 @@
     transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
-/* Modal aberto */
 .modal-redirecionamento.ativo {
     opacity: 1;
     visibility: visible;
 }
 
-/* Conteúdo principal */
+/* Conteúdo do modal */
+
 .modal-redirecionamento-conteudo {
-    position: relative;
-
     width: 100%;
-    max-width: 460px;
+    max-width: 480px;
 
-    padding: 40px 32px;
+    padding: 40px 35px;
 
     background: #F1FFE9;
-    color: #163812;
-
     border-radius: 20px;
 
     text-align: center;
 
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
 
     transform: translateY(15px);
     transition: transform 0.3s ease;
@@ -55,108 +51,108 @@
 }
 
 /* Ícone */
+
 .modal-redirecionamento-icone {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
 
-    width: 65px;
-    height: 65px;
+    width: 75px;
+    height: 75px;
 
-    margin: 0 auto 22px;
+    object-fit: contain;
 
-    background: #163812;
-    color: #F1FFE9;
-
-    border-radius: 50%;
-
-    font-size: 32px;
+    margin: 0 auto 15px;
 }
 
 /* Título */
-.modal-redirecionamento-conteudo h2 {
-    margin-bottom: 15px;
 
-    font-size: 24px;
+#modal-redirecionamento-titulo {
+    margin: 0 0 20px;
+
+    color: var(--cor-secundaria);
+
+    font-size: 25px;
     font-weight: 700;
 }
 
-/* Descrição */
-.modal-redirecionamento-conteudo p {
-    margin-bottom: 28px;
+/* Textos */
+
+#modal-redirecionamento-descricao {
+    color: var(--cor-principal);
 
     font-size: 16px;
     line-height: 1.6;
 }
 
+#modal-redirecionamento-descricao p {
+    margin: 0 0 18px;
+}
+
+#modal-redirecionamento-descricao p:last-child {
+    margin-bottom: 28px;
+}
+
+#modal-redirecionamento-descricao strong {
+    font-weight: 700;
+}
+
 /* Botões */
+
 .modal-redirecionamento-acoes {
     display: flex;
     justify-content: center;
-    gap: 14px;
+    gap: 15px;
 }
 
-/* Estilo geral dos botões */
 .modal-redirecionamento-acoes button {
     min-width: 125px;
 
     padding: 12px 22px;
 
-    border: 2px solid #163812;
-    border-radius: 10px;
+    border: 2px solid var(--cor-principal);
+    border-radius: 8px;
 
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 700;
 
     cursor: pointer;
 
-    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
-
-/* Cancelar */
-#cancelar-redirecionamento {
-    background: transparent;
-    color: #163812;
-}
-
-#cancelar-redirecionamento:hover {
-    background: #163812;
-    color: #F1FFE9;
+    transition: 0.2s ease;
 }
 
 /* Continuar */
+
 #continuar-redirecionamento {
-    background: #163812;
     color: #F1FFE9;
+    background: var(--cor-principal);
 }
 
 #continuar-redirecionamento:hover {
-    background: #285C20;
-    border-color: #285C20;
+    background: #24551D;
+    border-color: #24551D;
 }
 
-/* Efeito ao passar o mouse */
-.modal-redirecionamento-acoes button:hover {
-    transform: translateY(-2px);
+/* Cancelar */
+
+#cancelar-redirecionamento {
+    color: var(--cor-principal);
+    background: transparent;
+}
+
+#cancelar-redirecionamento:hover {
+    color: #F1FFE9;
+    background: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
 }
 
 /* Responsividade */
+
 @media (max-width: 480px) {
-
     .modal-redirecionamento-conteudo {
-        padding: 32px 22px;
-    }
-
-    .modal-redirecionamento-conteudo h2 {
-        font-size: 21px;
-    }
-
-    .modal-redirecionamento-conteudo p {
-        font-size: 14px;
+        padding: 30px 22px;
     }
 
     .modal-redirecionamento-acoes {
-        flex-direction: column-reverse;
+        flex-direction: column;
     }
 
     .modal-redirecionamento-acoes button {
