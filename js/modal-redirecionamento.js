@@ -62,7 +62,11 @@ document.addEventListener('click', function (evento) {
 
     // Redireciona ao clicar em Continuar.
     if (evento.target.closest('#continuar-redirecionamento')) {
-        window.location.href = 'https://marvinicius.itch.io/pegada-ecolgica';
+        window.open(
+            'https://marvinicius.itch.io/pegada-ecolgica',
+            '_blank',
+            'noopener,noreferrer'
+        );
     }
 });
 

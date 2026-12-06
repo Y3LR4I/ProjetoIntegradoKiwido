@@ -6,27 +6,41 @@
         aria-labelledby="modal-redirecionamento-titulo"
         aria-describedby="modal-redirecionamento-descricao">
 
-        <div class="modal-redirecionamento-icone">
-            <span>↗</span>
-        </div>
+        <img
+            src="../assets/icones/icone_atencao.png"
+            alt="Ícone de atenção"
+            class="modal-redirecionamento-icone"
+        >
 
         <h2 id="modal-redirecionamento-titulo">
-            Você está saindo do Mangue Vivo!
+            Atenção!
         </h2>
 
-        <p id="modal-redirecionamento-descricao">
-            Você será redirecionado para um site externo
-            para acessar o jogo. Deseja continuar?
-        </p>
+        <div id="modal-redirecionamento-descricao">
+
+            <p>
+                Você será <strong>redirecionado para um site externo.</strong>
+            </p>
+
+            <p>
+                Ao continuar, você deixará o nosso ambiente e passará a
+                navegar no site: <strong><em>Itch.Io</em></strong>
+            </p>
+
+            <p>
+                Deseja continuar?
+            </p>
+
+        </div>
 
         <div class="modal-redirecionamento-acoes">
 
-            <button type="button" id="cancelar-redirecionamento">
-                Cancelar
-            </button>
-
             <button type="button" id="continuar-redirecionamento">
                 Continuar
+            </button>
+
+            <button type="button" id="cancelar-redirecionamento">
+                Cancelar
             </button>
 
         </div>
