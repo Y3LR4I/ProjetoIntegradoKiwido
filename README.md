@@ -63,12 +63,12 @@ O principal objetivo do projeto Mangue Vivo é conscientizar os usuários sobre 
 | RF04 | Exibir a equipe do projeto | Como visitante quero ver a equipe do projeto para saber quem está por trás das ações do Mangue Vivo. | Concluído | `index.html`, `css/home.css`, `js/script.js`, `assets/images/time/` |
 | RF05 | Exibir a história do projeto | Como visitante quero conhecer a história do projeto por uma linha do tempo para entender sua trajetória. | Concluído | `index.html`, `css/home.css`, `js/script.js` |
 | RF06 | Listar as ações desenvolvidas | Como visitante quero ver quais ações o projeto já desenvolveu para conhecer seu impacto prático. | Concluído | `index.html`, `css/home.css` |
-| RF07 | Navegar pela galeria de fotos | Como visitante quero escolher um álbum por categoria (ações do grupo, trilhas guiadas, educação ambiental) e navegar pelas fotos para visualizar cada tipo de atividade do projeto na prática. | Concluído | _a preencher_ |
-| RF08 | Disponibilizar material de apoio para campo | Como visitante quero consultar conteúdo educativo sobre o manguezal em formato de slides para aprender sobre o ecossistema, inclusive durante trilhas e visitas a escolas. | Concluído | _a preencher_ |
-| RF09 | Exibir vídeos na galeria | Como visitante quero assistir a vídeos dentro da galeria para conhecer mais sobre o projeto e as atividades que eles desenvolvem. | Concluído | _a preencher_ |
+| RF07 | Navegar pela galeria de fotos | Como visitante quero escolher um álbum por categoria (ações do grupo, trilhas guiadas, educação ambiental) e navegar pelas fotos para visualizar cada tipo de atividade do projeto na prática. | Concluído |  `pages/galeria.html`, `css/galeria.css` |
+| RF08 | Disponibilizar material de apoio para campo | Como visitante quero consultar conteúdo educativo sobre o manguezal em formato de slides para aprender sobre o ecossistema, inclusive durante trilhas e visitas a escolas. | Concluído | `pages/materiais.html`, `css/materiais.css` |
+| RF09 | Exibir vídeos na galeria | Como visitante quero assistir a vídeos dentro da galeria para conhecer mais sobre o projeto e as atividades que eles desenvolvem. | Concluído | `pages/galeria.html`, `css/galeria.css` |
 | RF10 | Acessar o jornal digital | Como visitante quero acessar as edições do jornal digital para ler o conteúdo publicado. | Concluído | `pages/conteudos.html`, `pages/noticia.html`, `js/conteudos.js`, `js/noticia.js`, `data/noticias.json` |
-| RF11 | Listar eventos com status | Como visitante quero ver os próximos eventos, com data e indicação se já encerraram, para saber quando e como participar. | Concluído | _a preencher_ |
-| RF12 | Inscrever-se em um evento | Como visitante quero me inscrever em um evento pelo site para participar sem precisar sair da página. | Concluído | _a preencher_ |
+| RF11 | Listar eventos com status | Como visitante quero ver os próximos eventos, com data e indicação se já encerraram, para saber quando e como participar. | Concluído | `pages/eventos.html`, `css/eventos.css` |
+| RF12 | Inscrever-se em um evento | Como visitante quero me inscrever em um evento pelo site para participar sem precisar sair da página. | Concluído | `pages/eventos.html`, `css/eventos.css` |
 | RF13a | Iniciar uma partida do quiz | Como visitante quero iniciar uma nova partida do quiz para começar a jogar e testar meus conhecimentos sobre os animais do mangue. | Concluído | `pages/quiz.html`, `js/quiz/quiz.js`, `css/quiz.css` |
 | RF13b | Exibir a silhueta do animal | Como jogador quero ver a silhueta de um animal do mangue para tentar identificá-lo. | Concluído | `pages/quiz.html`, `js/quiz/quiz.js`, `assets/images/quiz/animais/` |
 | RF13c | Responder por meio de opções | Como jogador quero escolher o nome do animal entre opções apresentadas para responder de forma rápida e sem precisar digitar. | Concluído | `pages/quiz.html`, `js/quiz/quiz.js`, `css/quiz.css` |
@@ -356,6 +356,32 @@ projeto-mangue-vivo/
 </p>
  
 ![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
+
+<a name="licenca"></a>
+ 
+## Licença e uso de conteúdo
+ 
+### Código-fonte
+ 
+O código-fonte deste repositório (HTML, CSS, JavaScript e backend) é disponibilizado sob a licença [PolyForm Noncommercial 1.0.0](LICENSE). Em resumo:
+ 
+- É permitido usar, estudar, copiar e modificar o código para **fins não comerciais**, como estudo, pesquisa, educação e projetos sem fins lucrativos.
+- **Não é permitido** o uso comercial.
+- Ao redistribuir o código, é preciso manter o arquivo `LICENSE` e o aviso de copyright (`Required Notice`).
+ 
+Trata-se de uma licença de código disponível (*source-available*), e não de uma licença *open source* no sentido da OSI, justamente por restringir o uso comercial. O texto completo e oficial está no arquivo [`LICENSE`](LICENSE).
+ 
+### Imagens, textos e logotipos
+ 
+A licença acima **não se aplica** às fotografias, ilustrações, logotipos, textos institucionais, fontes e demais materiais da pasta `assets/` e dos conteúdos exibidos no site.
+ 
+- Esses materiais pertencem aos seus respectivos autores ou titulares e estão neste repositório apenas com finalidade acadêmica e de divulgação do Projeto Mangue Vivo.
+- **Não podem ser copiados, redistribuídos ou reutilizados** sem autorização de quem detém os direitos.
+- O nome e o brasão da UFC, o logotipo do Mangue Vivo e o logotipo da Kiwido são identidades visuais de seus respectivos titulares.
+ 
+### Pedidos de crédito ou remoção
+ 
+Se você é autor ou titular de algum material usado neste site e deseja que o crédito seja incluído ou corrigido, ou que o material seja removido, entre em contato: **[adicionar e-mail de contato]**.
  
 <a name="documento"></a>
  
