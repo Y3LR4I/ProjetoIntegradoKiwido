@@ -163,10 +163,10 @@ const animais = [
     {
         nome: "Peixe-Boi Pudim",
         categoria: "Aquático",
-        silhueta: "../assets/images/animais/peixe-boi_pudim_silhueta.png",
-        fotografia: "../assets/images/animais/peixe-boi_pudim.png",
+        silhueta: "../assets/images/animais/peixe-Boi_Pudim_silhueta.png",
+        fotografia: "../assets/images/animais/peixe-Boi_Pudim.png",
         autor: "",
-        desenho: "../assets/images/animais/peixe-boi_pudim_Desenho.png",
+        desenho: "../assets/images/animais/peixe-Boi_Pudim_Desenho.png",
         descricaoSilhueta: "Mamífero aquático de corpo grande e arredondado, com nadadeiras dianteiras, ausência de patas traseiras visíveis e uma cauda larga e achatada em formato de remo.",
         descricao: `O Peixe-Boi é um mamífero aquático que habita águas costeiras, estuários e ambientes de água doce. Possui um corpo robusto, nadadeiras dianteiras e uma cauda achatada que utiliza para nadar.
 
