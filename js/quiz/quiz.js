@@ -164,7 +164,7 @@ const animais = [
         nome: "Peixe-Boi Pudim",
         categoria: "Aquático",
         silhueta: "../assets/images/animais/peixe-boi_pudim_silhueta.png",
-        fotografia: "../assets/images/animais/peixe-boi_pudim.webp",
+        fotografia: "../assets/images/animais/peixe-boi_pudim.png",
         autor: "",
         desenho: "../assets/images/animais/peixe-boi_pudim_Desenho.png",
         descricaoSilhueta: "Mamífero aquático de corpo grande e arredondado, com nadadeiras dianteiras, ausência de patas traseiras visíveis e uma cauda larga e achatada em formato de remo.",
