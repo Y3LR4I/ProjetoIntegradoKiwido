@@ -841,11 +841,87 @@ margin-bottom: -4px;
         aspect-ratio: 1 / 1;
     }
 }
-
+    
 /* =========================================
    RESPONSIVIDADE DO MODAL
 ========================================= */
 
+/* Notebooks e tablets */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+
+    /* Limita o modal à altura disponível da tela */
+    #modal-galeria .modal-dialog {
+        margin: 1rem auto;
+    }
+
+    #modal-galeria .modal-content {
+        display: flex;
+        flex-direction: column;
+        max-height: calc(100dvh - 2rem);
+        overflow: hidden;
+    }
+
+    /* Cabeçalho compacto */
+    .galeria-modal-header {
+        min-height: 55px;
+        padding: 10px 18px;
+        flex-shrink: 0;
+    }
+
+    .galeria-modal-titulo {
+        font-size: 19px;
+    }
+
+    /* Corpo sem rolagem vertical nessa faixa de telas */
+    .galeria-modal-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        min-height: 0;
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    /* Imagem se adapta à altura da tela */
+    .galeria-modal-imagem-principal {
+        width: 100%;
+        height: clamp(140px, calc(100dvh - 430px), 360px);
+        flex: 0 1 auto;
+        min-height: 0;
+    }
+
+    /* Miniaturas mantidas em uma única linha */
+    .galeria-modal-miniaturas {
+        flex-shrink: 0;
+        gap: 10px;
+        margin-top: 12px;
+        padding-bottom: 3px;
+    }
+
+    .galeria-miniatura {
+        width: 100px;
+        height: 70px;
+        flex-basis: 100px;
+    }
+
+    /* Navegação compacta */
+    .galeria-modal-navegacao {
+        flex-shrink: 0;
+        gap: 18px;
+        margin-top: 12px;
+    }
+
+    .galeria-modal-contador {
+        font-size: 14px;
+    }
+
+    .galeria-modal-seta {
+        font-size: 25px;
+        padding: 3px 8px;
+    }
+}
+
+/* Celulares e telas menores */
 @media (max-width: 767.98px) {
 
     .galeria-modal-header {
@@ -880,7 +956,6 @@ margin-bottom: -4px;
         margin-top: 20px;
         gap: 18px;
     }
-
 }
 
 @media (max-width: 575.98px) {
@@ -894,8 +969,8 @@ margin-bottom: -4px;
         height: 65px;
         flex-basis: 80px;
     }
-
 }
+
 
 
 /* =========================================

@@ -244,7 +244,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     // ABRIR ÁLBUM
     // =========================================
 
-    function abrirAlbum(categoria) {
+
+    function abrirAlbum(categoria, indiceInicial = 0) {
 
         const imagens = dadosGaleria[categoria];
 
@@ -254,7 +255,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
 
         imagensAlbumAtual = imagens;
-        indiceImagemAtual = 0;
+
+        // Abre na imagem selecionada.
+        indiceImagemAtual = Math.min(
+            Math.max(indiceInicial, 0),
+            imagensAlbumAtual.length - 1
+        );
 
         criarModalAlbum();
 
@@ -267,7 +273,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         document.querySelector('#modal-galeria-titulo').textContent = titulo;
 
         renderizarImagemAtual();
-
         renderizarMiniaturas();
 
         const elementoModal = document.querySelector('#modal-galeria');
@@ -275,8 +280,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         const modal = bootstrap.Modal.getOrCreateInstance(elementoModal);
 
         modal.show();
-
     }
+
 
 
     // =========================================
@@ -465,6 +470,38 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
 
     });
+
+
+    // =========================================
+    // ABRIR ÁLBUM AO CLICAR NAS FOTOS DA PRÉVIA
+    // =========================================
+
+    document.querySelector('.galeria-container')
+        .addEventListener('click', evento => {
+
+            const imagemClicada = evento.target.closest('.galeria-imagem');
+
+            // Verifica se o clique aconteceu em uma foto.
+            if (!imagemClicada || !imagemClicada.querySelector('img')) {
+                return;
+            }
+
+            // Identifica a seção e sua categoria.
+            const secao = imagemClicada.closest('.galeria-secao');
+
+            const categoria = secao.dataset.categoria;
+
+            // Descobre a posição da foto dentro da seção.
+            const espacos = Array.from(
+                secao.querySelectorAll('.galeria-imagem')
+            );
+
+            const indice = espacos.indexOf(imagemClicada);
+
+            // Abre o álbum diretamente na foto clicada.
+            abrirAlbum(categoria, indice);
+
+        });
 
 
     // =========================================
