@@ -547,6 +547,13 @@
     display: grid;
 }
 
+/* Centraliza os integrantes quando o slide tiver apenas 3 membros */
+.time-slide:has(.membro:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 900px;
+    margin: 0 auto;
+}
+
 /* Card individual de cada integrante. */
 .membro {
     width: 100%;
